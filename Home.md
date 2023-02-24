@@ -4,10 +4,7 @@
 
 <p>- This is an <strong>alphabetical</strong><sup><b>1</b></sup> list of <a href="https://github.com/harbour/core"><strong>Harbour programming language</strong></a> <a href="http://foldoc.org/functions" rel="nofollow">functions</a>, along with a brief description, created with the primary aim to be used as a <strong>quick reference,</strong> by Harbour programmers.</p>
 <p>- In case you found errors or have suggestions, please create an <a href="https://github.com/Petewg/harbour-core/issues"><strong>issue</strong></a> and/or drop a message.</p>
-<p>★ <em>«Documenting is very, very hard; it’s time-consuming. To do it 
-right, you’ve got to do it like programming. You’ve got to deconstruct 
-it, put it together in nice ways, rewrite it when it’s wrong. People 
-don’t do that.»</em> — <a href="https://en.wikipedia.org/wiki/Ken_Thompson" rel="nofollow">Ken Thompson</a></p>
+
 
 <p>_____________________________________<br>
 <b><sup>1</sup> see also: <em><a class="internal present" href="https://github.com/Petewg/harbour-core/wiki/Functions-by-category">Functions by Category</a></em></b></p>
