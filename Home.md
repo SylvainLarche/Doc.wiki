@@ -26,7 +26,3 @@ hb_L | hb_M | hb_N_O | hb_P | hb_R | hb_S | hb_T | hb_U | hb_V | hb_W
 - This is an alphabetical1 list of [Harbour programming language](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a quick reference, by Harbour programmers.
 
 - In case you found errors or have suggestions, please create an [issue](https://github.com/Petewg/harbour-core/issues) and/or drop a message.
-
-★ «Documenting is very, very hard; it’s time-consuming. To do it right, you’ve got to do it like programming. You’ve got to deconstruct it, put it together in nice ways, rewrite it when it’s wrong. People don’t do that.» — [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson)
-
-
